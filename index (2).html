@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ถึงขิม</title>
+<meta name="claude:search" content="จดหมายรักถึงขิมจากนนท์ กดเปิดซองเพื่ออ่าน มีหัวใจลอยและพื้นหลังสีชมพูพาสเทล A love letter web page with an opening envelope.">
+<link href="https://fonts.googleapis.com/css2?family=Itim&family=Mali:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;padding:24px 16px;overflow-x:hidden;
+ font-family:Mali,sans-serif;color:#6b2240;background:linear-gradient(160deg,#ffe3ec,#ffc7d9 55%,#f7c4ee)}
+h1{font-family:Itim,cursive;font-weight:400;font-size:clamp(28px,8vw,44px);text-align:center;position:relative;z-index:1}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.stage{position:relative;z-index:1;width:min(340px,90vw);height:230px;margin-top:40px;border:0;background:none;cursor:pointer;perspective:900px;transition:transform .3s}
+.stage:hover{transform:translateY(-6px)}
+.stage>span{position:absolute;display:block}
+.back{inset:0;background:#e8607f;border-radius:14px;box-shadow:0 24px 40px #a3285035}
+.paper{left:8%;right:8%;top:14px;height:190px;background:#fffdf8;border-radius:8px;z-index:1;font:28px Itim,cursive;color:#c2305a;padding-top:26px;transition:transform .7s .45s}
+.front{inset:0;z-index:2;border-radius:14px;background:#ff8fab;clip-path:polygon(0 0,50% 55%,100% 0,100% 100%,0 100%)}
+.flap{left:0;right:0;top:0;height:62%;z-index:3;background:#ff7598;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .5s,z-index 0s .25s}
+.seal{left:50%;top:62%;z-index:4;width:58px;height:58px;margin:-29px;border-radius:50%;background:#c2185b;color:#fff;font-size:28px;line-height:58px;box-shadow:0 4px 10px #0003;animation:beat 1.2s infinite;transition:opacity .3s}
+.open .flap{transform:rotateX(180deg);z-index:0}
+.open .seal{opacity:0}
+.open .paper{transform:translateY(-95px)}
+@keyframes beat{15%,45%{transform:scale(1.15)}30%{transform:scale(1)}}
+</style>
+<h1 id="title">ขิม มีจดหมายถึงเธอ</h1>
+<button class="stage" id="env" aria-label="เปิดซองจดหมาย">
+ <span class="back"></span><span class="paper">ถึงขิม ♥</span><span class="front"></span><span class="flap"></span><span class="seal">♥</span>
+</button>
+<p id="hint">แตะที่ซองเพื่อเปิดนะ</p>
+
+<style>
+#hint{position:relative;z-index:1}
+#letter{position:relative;z-index:1;width:min(520px,100%);margin-top:14px;padding:14px;border-radius:10px;line-height:34px;animation:rise .8s both;
+ background:repeating-linear-gradient(-45deg,#e8607f 0 14px,#fffdf8 14px 24px,#8fb8e8 24px 38px,#fffdf8 38px 48px);box-shadow:0 24px 50px #a3285045;transform:rotate(-.6deg)}
+#letter[hidden]{display:none}
+#letter::before{content:"";position:absolute;top:-14px;left:50%;width:120px;height:30px;margin-left:-60px;background:#ffd6a5cc;transform:rotate(-3deg)}
+.sheet{padding:28px 22px 26px;border-radius:4px;background:#fffaf0}
+.stamp{float:right;width:62px;height:74px;margin:0 0 8px 10px;border:4px dotted #fffaf0;outline:2px solid #e8a0b4;background:#ffc2d4;color:#c2185b;font-size:32px;line-height:66px;text-align:center;transform:rotate(6deg)}
+#letter h2{font:400 32px/68px Itim,cursive;color:#c2305a}
+.lines{background:repeating-linear-gradient(transparent 0 33px,#f3c5d1 33px 34px)}
+#letter .lines p{text-indent:2em;margin-bottom:34px}
+#letter .lines .sign{text-indent:0;text-align:right;margin:0;font-weight:600;color:#c2305a}
+#again{display:block;margin:20px auto 0;border:0;border-radius:99px;padding:10px 22px;background:#c2185b;color:#fff;font:600 15px Mali,sans-serif;cursor:pointer}
+@keyframes rise{from{opacity:0;transform:translateY(30px)}}
+</style>
+<article id="letter" hidden>
+ <!-- แก้ข้อความจดหมายตรงนี้ -->
+ <div class="sheet">
+ <span class="stamp" aria-hidden="true">♥</span>
+ <h2>ถึงขิม</h2>
+ <div class="lines">
+ <p>เราคิดอยู่นานว่าจะบอกยังไงดี สุดท้ายเลยทำเว็บนี้ให้เธอซะเลย</p>
+ <p>ขอบคุณนะที่อยู่ข้างกัน ทั้งวันที่สนุกและวันที่เหนื่อย แค่มีเธอ วันธรรมดาของเราก็ดีขึ้นเยอะเลย</p>
+ <p>เราอาจจะพูดไม่เก่ง แต่อยากให้รู้ว่าเรารักเธอมาก และอยากดูแลกันไปเรื่อยๆ</p>
+ <p class="sign">รักนะ<br>จากนนท์ ♥</p>
+ </div>
+ </div>
+ <button id="again">ส่งหัวใจให้อีกรอบ</button>
+</article>
+
+<style>
+.heart{position:fixed;bottom:-40px;z-index:0;pointer-events:none;color:#ff5c8a;animation:float linear forwards}
+@keyframes float{to{transform:translateY(-115vh) rotate(40deg);opacity:0}}
+</style>
+<script>
+const env = document.getElementById('env');
+const letter = document.getElementById('letter');
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+function heart() {
+  if (calm) return;
+  const h = document.createElement('span');
+  h.className = 'heart';
+  h.textContent = '♥';
+  h.style.left = Math.random() * 95 + 'vw';
+  h.style.fontSize = 14 + Math.random() * 26 + 'px';
+  h.style.animationDuration = 4 + Math.random() * 4 + 's';
+  h.onanimationend = () => h.remove();
+  document.body.appendChild(h);
+}
+const burst = () => { for (let i = 0; i < 30; i++) setTimeout(heart, i * 80); };
+setInterval(heart, 700);
+
+env.addEventListener('click', () => {
+  if (env.classList.contains('open')) return;
+  env.classList.add('open');
+  document.getElementById('hint').hidden = true;
+  setTimeout(() => {
+    env.style.display = 'none';
+    letter.hidden = false;
+    burst();
+  }, calm ? 0 : 1500);
+});
+document.getElementById('again').addEventListener('click', burst);
+</script>
+</body>
+</html>
